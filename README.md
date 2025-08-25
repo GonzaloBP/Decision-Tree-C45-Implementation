@@ -70,14 +70,6 @@ Este método es para desarrolladores que deseen ejecutar o modificar el código 
     python Programa/mainWindow.py
     ```
 
-## Paper de Investigación
-
-El análisis teórico, la metodología de la simulación, los resultados obtenidos y las conclusiones del estudio comparativo están documentados en el siguiente paper:
-
-📄 **[Análisis Comparativo de Medidas de Evaluación de Nodos en Árboles de Decisión.pdf](./[nombre-del-archivo-paper].pdf)**
-
-*(Nota: Renombra el enlace para que coincida con el nombre de tu archivo PDF)*
-
 ## Autores
 
 Este proyecto fue un esfuerzo colaborativo de:
